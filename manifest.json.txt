@@ -1,10 +1,12 @@
-
 {
-  "name": "NOIR NOTES ULTIMATE",
-  "short_name": "NOIR NOTES",
-  "start_url": "./index.html",
+  "id": "./",
+  "name": "NoirNotes",
+  "short_name": "NoirNotes",
+  "description": "Стильное приложение для заметок",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#090909",
-  "theme_color": "#090909",
-  "description": "Твои мысли в одном месте"
+  "theme_color": "#090909"
 }
